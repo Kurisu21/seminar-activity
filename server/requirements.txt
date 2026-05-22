@@ -2,3 +2,4 @@ flask
 Flask-SQLAlchemy
 flasgger
 flask-cors
+https://drive.google.com/drive/folders/1s84sCjHr2aTl54Y5O9c42kInqwIqWuuI?usp=sharing
